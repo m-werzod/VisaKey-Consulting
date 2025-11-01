@@ -1,0 +1,167 @@
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: linear-gradient(120deg, #1C3879 0%, #607EAA 100%);
+  margin: 0;
+  color: #fff;
+}
+header {
+  text-align: center;
+  background: #1C3879;
+  padding: 16px 0;
+}
+.logo {
+  width: 120px;
+  margin-bottom: 8px;
+}
+#main-title {
+  font-size: 2.5rem;
+  color: #F9D923;
+  font-weight: bold;
+  margin: 0;
+}
+#language-switcher {
+  position: absolute;
+  right: 30px;
+  top: 20px;
+}
+#language-switcher button {
+  background: #F9D923;
+  color: #1C3879;
+  border: none;
+  padding: 8px 14px;
+  margin-left: 5px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#language-switcher button:hover {
+  background: #FFB100;
+}
+.hero-bg {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.hero-gif {
+  width: 220px;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.25);
+  margin: 0 auto;
+  display: block;
+}
+#hero {
+  text-align: center;
+  padding: 32px 12px;
+  background: rgba(24, 56, 121, 0.06);
+}
+#hero-title {
+  font-size: 2rem;
+  color: #F9D923;
+}
+#hero-subtitle {
+  font-size: 1.15rem;
+  margin: 12px 0 20px 0;
+}
+#cta-btn {
+  background: #F9D923;
+  color: #1C3879;
+  border: none;
+  padding: 14px 44px;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#cta-btn:hover {
+  background: #FFB100;
+}
+#services {
+  background: #607EAA;
+  padding: 28px 10px;
+  border-radius: 18px;
+  margin: 32px auto;
+  max-width: 600px;
+}
+#services-title {
+  color: #F9D923;
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+#services-list {
+  list-style: disc inside;
+  font-size: 1.12rem;
+}
+#contacts {
+  background: #324976;
+  padding: 22px 10px;
+  margin: 20px auto 32px auto;
+  max-width: 600px;
+  border-radius: 18px;
+}
+#contacts-title {
+  color: #F9D923;
+  font-size: 1.3rem;
+}
+#contacts a {
+  color: #F9D923;
+  text-decoration: underline;
+}
+#register {
+  background: #fff;
+  color: #1C3879;
+  padding: 28px 10px;
+  max-width: 500px;
+  margin: 0 auto 40px auto;
+  border-radius: 20px;
+  box-shadow: 0 2px 18px rgba(0,0,0,0.08);
+}
+#register-title {
+  color: #1C3879;
+  text-align: center;
+  font-size: 1.3rem;
+}
+#reg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#reg-form input, #reg-form textarea {
+  border: 1.5px solid #1C3879;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 1rem;
+}
+#reg-form button {
+  background: #1C3879;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#reg-form button:hover {
+  background: #F9D923;
+  color: #1C3879;
+}
+#form-result {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #1C3879;
+}
+footer {
+  background: #1C3879;
+  color: #F9D923;
+  text-align: center;
+  padding: 14px 0;
+  margin-top: 20px;
+}
+@media (max-width: 600px) {
+  .hero-gif { width: 120px; }
+  #main-title { font-size: 1.5rem; }
+  #hero-title { font-size: 1.1rem; }
+}

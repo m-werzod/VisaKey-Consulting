@@ -1,0 +1,8 @@
+<svg width="220" height="60" viewBox="0 0 220 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="10" y="38" font-family="Montserrat" font-size="32" fill="#1C3879" font-weight="bold">VisaKey</text>
+  <rect x="140" y="20" width="65" height="25" rx="12" fill="#F9D923"/>
+  <text x="150" y="38" font-family="Montserrat" font-size="16" fill="#1C3879">Consulting</text>
+  <path d="M65 45 Q85 10 110 45" stroke="#F9D923" stroke-width="3" fill="none"/>
+  <circle cx="65" cy="45" r="4" fill="#F9D923"/>
+  <circle cx="110" cy="45" r="4" fill="#F9D923"/>
+</svg>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VisaKey Consulting</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="p/logo1.svg" />
+</head>
+<body>
+  <div id="language-switcher">
+    <button onclick="setLanguage('uz')">O'zbekcha</button>
+    <button onclick="setLanguage('ru')">Русский</button>
+  </div>
+  <header>
+   <!--<img src="public/logo1.svg" alt="VisaKey Consulting Logo" class="logo"/>--> 
+    <h1 id="main-title">VisaKey Consulting</h1>
+    <audio id="welcome-audio" src="audio/goodmorning.mp3" preload="auto"></audio>
+  </header>
+  <main>
+    <section id="hero">
+      <div class="hero-bg">
+      <!--<img src="public/animated-usa.gif" alt="USA Animation" class="hero-gif"/>-->  
+      </div>
+      <h2 id="hero-title">Amerikada O‘qish va Grantlar uchun Yo‘l Oching!</h2>
+      <p id="hero-subtitle">
+        100% gacha grant yutish imkoniyati! Agar universitetga kira olmasangiz, pulingiz 100% qaytariladi.<br/>
+        Amerikaga vizaga yordam va to‘liq konsultatsiya – ipidan ignasigacha!
+      </p>
+      <button id="cta-btn" onclick="scrollToForm()">Murojaat Qilish</button>
+    </section>
+    <section id="services">
+      <h3 id="services-title">Xizmatlarimiz</h3>
+      <ul id="services-list">
+        <li>Amerikaga talaba vizasi olishda to‘liq yordam</li>
+        <li>100% gacha grant yutish imkoniyati</li>
+        <li>Universitet tanlash va hujjat topshirish</li>
+        <li>Viza suhbati uchun tayyorlov</li>
+        <li>Sifatli maslahat va mentorlik</li>
+        <li>100% pulni qaytarish kafolati (universitetga kira olmasangiz)</li>
+      </ul>
+    </section>
+    <section id="contacts">
+      <h3 id="contacts-title">Kontaktlar</h3>
+      <ul>
+        <li>Telefon: <a href="tel:+998942055512">+998 94 205 55 12</a>, <a href="tel:+998932885403">+998 93 288 54 03</a></li>
+        <li>Telegram: <a href="https://t.me/Werzod_Usmanov">@Werzod_Usmanov</a></li>
+      </ul>
+    </section>
+    <section id="register">
+      <h3 id="register-title">Ro‘yxatdan o‘tish</h3>
+      <form id="reg-form" onsubmit="return submitForm(event)">
+        <input type="text" name="name" placeholder="Ismingiz" required />
+        <input type="tel" name="phone" placeholder="Telefon raqamingiz" required />
+        <input type="text" name="telegram" placeholder="Telegram username" required />
+        <textarea name="message" placeholder="Qo‘shimcha savollaringiz" rows="3"></textarea>
+        <button type="submit">Yuborish</button>
+      </form>
+      <p id="form-result"></p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 VisaKey Consulting. Barcha huquqlar himoyalangan.</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
